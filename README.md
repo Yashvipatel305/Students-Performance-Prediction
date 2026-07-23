@@ -14,7 +14,7 @@ Student performance is heavily influenced by a combination of demographic and so
 
 ## Tech Stack & Libraries Used
 - **Language:** Python
-- **Environment:** Jupyter Notebook / Google Colab
+- **Environment:** Jupyter Notebook 
 - **Libraries:** Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn
 
 ## Workflow & Key Steps Performed
@@ -30,7 +30,6 @@ Student performance is heavily influenced by a combination of demographic and so
 - Linear Regression
 - Decision Tree Regressor
 - Random Forest Regressor
-- Gradient Boosting Regressor
 
 ## Evaluation Metrics Used
 - Mean Absolute Error (MAE)
